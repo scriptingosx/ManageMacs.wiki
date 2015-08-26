@@ -1,8 +1,6 @@
-# Welcome to the ManageMacs wiki!
+# Configuration and Settings
 
-## Configuration and Settings
-
-### Configuration Profiles
+## Configuration Profiles
 
 - Active Directory
 - Desktop Picture
@@ -10,15 +8,15 @@
 - Magic Mouse Right Click
 
 
-### Other Configruation
+## Other Configruation
 
 - [[Secure Shell (SSH) or Remote Login]]
-- Apple Remote Desktop Client or Remote Management
+- [[Apple Remote Desktop Client or Remote Management]]
 - Bluetooth
 - iCloud Setup page
 - Time Server (NTP)
 
-## Application Installation and settings
+# Application Installation and settings
 
 - MacTeX
 - Google Chrome
