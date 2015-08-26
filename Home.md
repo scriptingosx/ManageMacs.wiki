@@ -12,7 +12,7 @@
 
 ### Other Configruation
 
-- [[Secure Shell (SSH) or Remote Login|Enable SSH]]
+- [[Secure Shell (SSH) or Remote Login]]
 - Apple Remote Desktop Client or Remote Management
 - Bluetooth
 - iCloud Setup page

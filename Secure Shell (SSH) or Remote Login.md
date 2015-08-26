@@ -1,4 +1,4 @@
-# Enable SSH access
+# Secure Shell (SSH) or Remote Login
 
 SSH (secure shell) access is important for administrators as it provides a secure and encrypted remote access to a client. There are SSH clients on any platform, including iOS, so this is a flexible way remote control a Mac.
 
